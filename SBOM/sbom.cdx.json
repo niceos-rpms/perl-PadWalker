@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/PadWalker"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-PadWalker",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-PadWalker"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "efdadd6cb578a0df8576e755923098541adc4395556d63e4ee23062dcc7b7e17"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "16da9e4e1a001c4749172fa4f607f74241894ff87035a99790f6eb4003e29101"
+        }
+      ],
+      "purl": "pkg:rpm/perl-PadWalker@2.5-1",
+      "type": "library",
+      "version": "2.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07b26abb841146af32072a8d68cb90176ffb176fd9268e6f2f7d106f817a0cd0"
+        }
+      ],
+      "name": "PadWalker-2.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RO/ROBIN/PadWalker-2.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "PadWalker-2.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/PadWalker"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-PadWalker",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-PadWalker"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "efdadd6cb578a0df8576e755923098541adc4395556d63e4ee23062dcc7b7e17"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "16da9e4e1a001c4749172fa4f607f74241894ff87035a99790f6eb4003e29101"
+        }
+      ],
+      "purl": "pkg:rpm/perl-PadWalker@2.5-1",
+      "type": "library",
+      "version": "2.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

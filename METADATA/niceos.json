@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-padwalker:perl-padwalker:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "gcc",
+      "make",
+      "perl",
+      "perl(Data::Dumper)",
+      "perl(DynaLoader)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(strict)",
+      "perl(vars)",
+      "perl(warnings)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(DynaLoader)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-PadWalker@2.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "16da9e4e1a001c4749172fa4f607f74241894ff87035a99790f6eb4003e29101",
+  "metadata_format": 2,
+  "package_dir": "perl-PadWalker",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-PadWalker.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "PadWalker-2.5.tar.gz",
+        "gost12": "b983df5df6446c0dd79b0379f421c4ac48c77ebf138affd6e26f1db9f714e7a1",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "PadWalker-2.5.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RO/ROBIN/PadWalker-2.5.tar.gz",
+        "sha256": "07b26abb841146af32072a8d68cb90176ffb176fd9268e6f2f7d106f817a0cd0",
+        "size": 16342,
+        "token": "https://cpan.metacpan.org/authors/id/R/RO/ROBIN/PadWalker-2.5.tar.gz",
+        "wanted": "PadWalker-2.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.5-1",
+    "gost12": "fda21d4b1d4eb810c4b62fe5814e98e24094eef25f2e70a85114eb596a061dd6",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-PadWalker",
+    "preprocessed_sha256": "b6c8a7961af372756d5f39605f42c8a0f873fc476c24ef3bd07c41accf978870",
+    "release": "1",
+    "sha256": "efdadd6cb578a0df8576e755923098541adc4395556d63e4ee23062dcc7b7e17",
+    "summary": "Play with other people's lexical variables",
+    "url": "https://metacpan.org/release/PadWalker",
+    "version": "2.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

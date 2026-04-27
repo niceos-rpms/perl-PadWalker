@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "PadWalker-2.5.tar.gz",
+      "gost12": "b983df5df6446c0dd79b0379f421c4ac48c77ebf138affd6e26f1db9f714e7a1",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "PadWalker-2.5.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RO/ROBIN/PadWalker-2.5.tar.gz",
+      "sha256": "07b26abb841146af32072a8d68cb90176ffb176fd9268e6f2f7d106f817a0cd0",
+      "size": 16342,
+      "token": "https://cpan.metacpan.org/authors/id/R/RO/ROBIN/PadWalker-2.5.tar.gz",
+      "wanted": "PadWalker-2.5.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-PadWalker",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.5-1",
+    "name": "perl-PadWalker",
+    "release": "1",
+    "version": "2.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-PadWalker.spec",
+    "gost12": "fda21d4b1d4eb810c4b62fe5814e98e24094eef25f2e70a85114eb596a061dd6",
+    "preprocessed_sha256": "b6c8a7961af372756d5f39605f42c8a0f873fc476c24ef3bd07c41accf978870",
+    "sha256": "efdadd6cb578a0df8576e755923098541adc4395556d63e4ee23062dcc7b7e17"
+  }
+}
